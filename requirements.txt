@@ -1,0 +1,20 @@
+# Data Acquisition
+yfinance>=0.2.31
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Web Framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Visualization (server-side)
+plotly>=5.18.0
+
+# Testing
+pytest>=7.4.0
